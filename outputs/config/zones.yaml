@@ -1,0 +1,57 @@
+# config/zones.yaml
+# Per-zone PPE requirement profiles
+# Risk levels: low | medium | high | critical
+# PPE keys must match class names in your dataset
+
+zones:
+  general_area:
+    risk_level: low
+    required_ppe:
+      - helmet
+      - vest
+
+  construction_floor:
+    risk_level: high
+    required_ppe:
+      - helmet
+      - vest
+      - gloves
+      - boots
+
+  electrical_zone:
+    risk_level: critical
+    required_ppe:
+      - helmet
+      - vest
+      - gloves
+      - goggles
+      - boots
+
+  elevated_work:
+    risk_level: critical
+    required_ppe:
+      - helmet
+      - vest
+      - harness
+      - boots
+
+  chemical_zone:
+    risk_level: high
+    required_ppe:
+      - helmet
+      - vest
+      - gloves
+      - goggles
+      - boots
+
+# Default zone applied when camera zone is not mapped
+default_zone: general_area
+
+# Dwell time (seconds) before Tier 2 escalation
+violation_dwell_threshold_seconds: 10
+
+# Camera-to-zone mapping (add your camera IDs here)
+camera_zone_map:
+  cam_0: construction_floor
+  cam_1: general_area
+  webcam: construction_floor

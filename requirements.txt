@@ -1,0 +1,42 @@
+numpy==1.26.4
+opencv-python
+pyyaml
+python-dotenv
+pandas
+fastapi
+uvicorn
+ultralytics
+roboflow
+datasets
+huggingface_hub
+# Core detection
+ultralytics==8.2.18
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Roboflow dataset download
+roboflow==1.1.37
+
+# Computer vision
+opencv-python==4.9.0.80
+Pillow>=10.0.0
+numpy==1.26.4
+
+# Tracking
+# lap is optional and not required by current SimpleTracker implementation.
+
+# Config & env
+python-dotenv==1.0.1
+PyYAML>=6.0
+
+# Audit & reporting
+pandas>=2.0.0
+
+# API server (optional dashboard)
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart>=0.0.9
+imageio-ffmpeg>=0.5.1
+
+# Utilities
+tqdm>=4.66.0

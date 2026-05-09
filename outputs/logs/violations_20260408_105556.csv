@@ -1,0 +1,16 @@
+datetime_human,timestamp_iso,camera_id,zone_id,risk_level,worker_id,detected_ppe,missing_ppe,compliance_verdict,remediation_tier,frame_index
+2026-04-08 10:55:57,2026-04-08T10:55:57,cam_0,general_area,low,W1,,helmet;vest,VIOLATION,1,2
+2026-04-08 10:55:57,2026-04-08T10:55:57,cam_0,general_area,low,W2,,helmet;vest,VIOLATION,1,2
+2026-04-08 10:56:07,2026-04-08T10:56:07,cam_0,general_area,low,W2,,helmet;vest,VIOLATION,2,50
+2026-04-08 10:56:07,2026-04-08T10:56:07,cam_0,general_area,low,W1,,helmet;vest,VIOLATION,2,50
+2026-04-08 10:56:08,2026-04-08T10:56:08,cam_0,general_area,low,W3,,helmet;vest,VIOLATION,1,54
+2026-04-08 10:56:11,2026-04-08T10:56:11,cam_0,general_area,low,W4,,helmet;vest,VIOLATION,1,64
+2026-04-08 10:56:19,2026-04-08T10:56:19,cam_0,general_area,low,W3,,helmet;vest,VIOLATION,2,102
+2026-04-08 10:56:19,2026-04-08T10:56:19,cam_0,general_area,low,W5,,helmet;vest,VIOLATION,1,102
+2026-04-08 10:56:25,2026-04-08T10:56:25,cam_0,general_area,low,W6,,helmet;vest,VIOLATION,1,132
+2026-04-08 10:56:27,2026-04-08T10:56:27,cam_0,general_area,low,W7,,helmet;vest,VIOLATION,1,140
+2026-04-08 10:56:31,2026-04-08T10:56:31,cam_0,general_area,low,W8,,helmet;vest,VIOLATION,1,154
+2026-04-08 10:56:32,2026-04-08T10:56:32,cam_0,general_area,low,W9,,helmet;vest,VIOLATION,1,158
+2026-04-08 10:56:33,2026-04-08T10:56:33,cam_0,general_area,low,W5,,helmet;vest,VIOLATION,1,162
+2026-04-08 10:56:35,2026-04-08T10:56:35,cam_0,general_area,low,W6,,helmet;vest,VIOLATION,2,188
+2026-04-08 10:56:39,2026-04-08T10:56:39,cam_0,general_area,low,W10,,helmet;vest,VIOLATION,1,234
